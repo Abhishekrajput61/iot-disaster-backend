@@ -1,0 +1,20 @@
+{
+  "system_mode": "CRITICAL",
+  "health": {
+    "hr": 48,
+    "spo2": 82
+  },
+  "location": {
+    "area": "Forest",
+    "lat": 30.3,
+    "lon": 78.0
+  },
+  "device": {
+    "battery": 14,
+    "network": "Weak"
+  },
+  "environment": {
+    "temp": 10,
+    "humidity": 80
+  }
+}
